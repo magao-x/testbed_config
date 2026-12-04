@@ -18,6 +18,12 @@ camham-dark             shmimIntegrator
 camham-avg              shmimIntegrator
 camham-sw               streamWriter
 
+###camfire #####
+camfire                  hamCtrl
+camfire-dark             shmimIntegrator
+camfire-avg              shmimIntegrator
+camfire-sw               streamWriter
+
 # camlgsfp-sw             streamWriter
 mzmqServerTIC           mzmqServer
 mzmqServerTIC_Remote    mzmqServer
